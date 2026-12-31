@@ -3,8 +3,9 @@
 A single-file browser physics, chemistry, optics, and sandbox game built with HTML5 Canvas and JavaScript. No build step or external assets are required.
 
 ## Play
-* Play directly via GitHub Pages: `https://supremacy9s.github.io/Element-Lab-/Element_Lab_Extreme.html`
+* [Play Element Lab on GitHub Pages](https://supremacy9s.github.io/<repo-name>/Element_Lab_Extreme.html)
 * Or download `Element_Lab_Extreme.html` and open it in any modern browser.
+
 
 ## Key Features
 * **Elements & Periodic Table:** Powders, liquids, solids, gases, metals, nuclear isotopes, explosives, and an interactive Periodic Table picker.
